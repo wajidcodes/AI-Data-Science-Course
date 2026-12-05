@@ -1,1 +1,1 @@
-# AI-and-Data-Science-Course
+# AI & Data Science Course
