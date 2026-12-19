@@ -4,6 +4,9 @@
 
 The class installed Node.js, npm, and n8n, discussed why Node.js is used, and built a simple email workflow with two nodes: one to receive an email and one to send a reply.
 
+- [Quick installation commands](installation.md)
+- [Importable two-node email-reply workflow](workflows/simple-email-reply.json)
+
 ## Node.js and npm
 
 - **JavaScript** is widely used in web browsers, but it is not limited to browsers.

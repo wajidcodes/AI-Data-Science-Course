@@ -1,0 +1,68 @@
+{
+  "name": "Simple Email Reply (2 Nodes)",
+  "nodes": [
+    {
+      "parameters": {
+        "mailbox": "INBOX",
+        "postProcessAction": "read",
+        "format": "resolved",
+        "options": {
+          "customEmailConfig": "[\"UNSEEN\"]",
+          "trackLastMessageId": true
+        }
+      },
+      "id": "0b681b58-a4fe-491f-96f3-ee401443f903",
+      "name": "Receive Email",
+      "type": "n8n-nodes-base.emailReadImap",
+      "typeVersion": 2.2,
+      "position": [
+        260,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "resource": "email",
+        "operation": "send",
+        "fromEmail": "your-email@example.com",
+        "toEmail": "={{ $json.from.value[0].address }}",
+        "subject": "={{ 'Re: ' + ($json.subject || 'your message') }}",
+        "emailFormat": "text",
+        "text": "Thanks for your email. This is an automated reply.",
+        "options": {
+          "appendAttribution": false
+        }
+      },
+      "id": "03151d57-4f41-44d7-b128-b4220e6e03eb",
+      "name": "Send Reply",
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 2.2,
+      "position": [
+        520,
+        300
+      ]
+    }
+  ],
+  "connections": {
+    "Receive Email": {
+      "main": [
+        [
+          {
+            "node": "Send Reply",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "versionId": "ec01870b-1fbb-40e1-a842-7ba3baf4bef9",
+  "meta": {
+    "templateCredsSetupCompleted": false
+  },
+  "tags": []
+}

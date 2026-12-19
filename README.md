@@ -9,7 +9,7 @@ My lecture notes, diagrams, and practice from the 10-month AI and Data Science c
 | 01 | Course orientation | [Read notes](01-Course-Orientation/notes.md) |
 | 02 | AI and Data Science course overview | [Read notes](02-AI-and-Data-Science-Overview/notes.md) |
 | 03 | Introduction to n8n and AI agents | [Read notes](03-Introduction-to-n8n-and-AI-Agents/notes.md) |
-| 04 | Node.js, npm, n8n installation, and email automation | [Read notes](04-Node-npm-n8n-Installation-and-Email-Automation/notes.md) |
+| 04 | Node.js, npm, n8n installation, and email automation | [Notes](04-Node-npm-n8n-Installation-and-Email-Automation/notes.md) · [Commands](04-Node-npm-n8n-Installation-and-Email-Automation/installation.md) · [Workflow JSON](04-Node-npm-n8n-Installation-and-Email-Automation/workflows/simple-email-reply.json) |
 | 05 | Next class to document | In progress |
 
 ## Repository layout
@@ -29,7 +29,10 @@ AI-Data-Science-Course/
 │   └── notes.md
 └── 04-Node-npm-n8n-Installation-and-Email-Automation/
     ├── README.md
-    └── notes.md
+    ├── notes.md
+    ├── installation.md
+    └── workflows/
+        └── simple-email-reply.json
 ```
 
 Each lecture folder has a short `README.md` for navigation and a `notes.md` with the fuller class summary. Diagrams, screenshots, workflow exports, and exercises belong inside the lecture folder that uses them.
@@ -38,7 +41,7 @@ Each lecture folder has a short `README.md` for navigation and a `notes.md` with
 
 - Use a two-digit class number and a short, descriptive topic in each folder name.
 - Keep lecture notes factual; mark a rough or incomplete class diagram as a sketch.
-- Add installation commands only after recording the operating system and exact steps used in class.
+- Keep setup commands in a short installation file and note version requirements or platform-specific steps.
 - Do not commit passwords, API keys, email credentials, or other secrets.
 
 ---
